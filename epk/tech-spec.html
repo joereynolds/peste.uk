@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tech Spec | PESTE</title>
+  <meta name="description" content="Tech spec for Peste - UK progressive hardcore band. Live setup for vocals, guitar, bass and drums.">
+  <link rel="stylesheet" href="../style.css">
+  <style>
+    .nav-link {
+      display: inline-block;
+      font-family: var(--font-punk);
+      font-size: 0.9rem;
+      letter-spacing: 0.1em;
+      color: var(--grey-muted);
+      text-decoration: none;
+      margin-bottom: 1rem;
+      transition: color 0.2s ease;
+    }
+    .nav-link:hover {
+      color: var(--red-bright);
+    }
+
+    .main-content {
+      gap: 2rem;
+    }
+
+    .section-heading {
+      margin-bottom: 0.5rem;
+    }
+
+    .tech-list {
+      margin-left: 1.25rem;
+    }
+
+    .stage {
+      display: block;
+      width: 100%;
+      max-width: 640px;
+      height: auto;
+      margin: 1rem auto 0;
+    }
+    .stage text {
+      fill: var(--grey-light);
+      font-family: var(--font-body);
+      font-size: 17px;
+      text-anchor: middle;
+    }
+    .stage .name {
+      font-family: var(--font-punk);
+      font-size: 20px;
+      letter-spacing: 0.08em;
+    }
+    .stage .small {
+      font-size: 15px;
+    }
+    .stage .line {
+      fill: none;
+      stroke: var(--grey-light);
+      stroke-width: 2;
+    }
+    .stage .shell {
+      fill: var(--bg-card);
+    }
+    .stage .cab,
+    .stage .cymbal {
+      fill: var(--red-primary);
+    }
+    .stage .mic {
+      fill: var(--grey-light);
+    }
+    .stage .edge {
+      stroke: var(--grey-muted);
+      stroke-dasharray: 6 6;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <a href="index.html" class="nav-link">BACK TO PRESS KIT</a>
+
+    <header class="header">
+      <h1 class="brand-title">TECH SPEC</h1>
+      <div class="brand-subtitle">PESTE | Progressive Hardcore</div>
+    </header>
+
+    <main class="main-content">
+
+      <section>
+        <h2 class="section-heading">Stage setup</h2>
+        <p>As viewed from the audience.</p>
+        <svg class="stage" viewBox="0 0 560 440" role="img" aria-label="Stage plan viewed from the audience: Joe on guitar on the left, Lew on drums at the back in the centre, Matt on bass on the right, George on vocals at the front in the centre.">
+          <!-- Drums -->
+          <text x="280" y="24" class="name">LEW</text>
+          <text x="280" y="46">Drums</text>
+          <g class="line">
+            <path d="M205 100V215M355 100V215M362 150V215" />
+            <rect x="200" y="160" width="46" height="50" class="shell" />
+            <rect x="258" y="102" width="44" height="36" class="shell" />
+            <circle cx="280" cy="178" r="38" class="shell" />
+          </g>
+          <g class="cymbal">
+            <ellipse cx="205" cy="98" rx="34" ry="7" />
+            <ellipse cx="355" cy="98" rx="34" ry="7" />
+            <ellipse cx="362" cy="150" rx="22" ry="5" />
+          </g>
+
+          <!-- Guitar -->
+          <g class="line">
+            <rect x="35" y="112" width="100" height="26" class="shell" />
+            <rect x="35" y="142" width="100" height="80" class="cab" />
+          </g>
+          <text x="85" y="131" class="small">Head</text>
+          <text x="85" y="188">Cab</text>
+          <text x="85" y="252" class="name">JOE</text>
+          <text x="85" y="274">Guitar</text>
+
+          <!-- Bass -->
+          <g class="line">
+            <rect x="425" y="176" width="100" height="46" class="shell" />
+          </g>
+          <text x="475" y="205" class="small">HX Stomp</text>
+          <text x="475" y="252" class="name">MATT</text>
+          <text x="475" y="274">Bass</text>
+
+          <!-- Vocals -->
+          <g class="line">
+            <path d="M280 290V340M262 340H298" />
+            <circle cx="280" cy="280" r="10" class="mic" />
+          </g>
+          <text x="280" y="364" class="name">GEORGE</text>
+          <text x="280" y="386">Vocals</text>
+
+          <path d="M20 404H540" class="edge" />
+          <text x="280" y="430" class="small">AUDIENCE</text>
+        </svg>
+      </section>
+
+      <section>
+        <h2 class="section-heading">What we bring</h2>
+        <ul class="tech-list">
+          <li>Guitar amp: a Mesa Boogie head, or a Fractal modeller with an Orange Pedal Baby power amp</li>
+          <li>Bass: a Line 6 HX Stomp, which replaces a bass amp</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2 class="section-heading">What we need from the venue</h2>
+        <ul class="tech-list">
+          <li>1 vocal mic with a long XLR cable</li>
+          <li>1 guitar cab (we can bring our own if necessary)</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2 class="section-heading">Drum kit</h2>
+        <ul class="tech-list">
+          <li>1 rack tom and 1 floor tom (1-up, 1-down)</li>
+          <li>Single kick pedal</li>
+          <li>Drum breakables</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2 class="section-heading">Channel list</h2>
+        <ol class="tech-list">
+          <li>Kick drum</li>
+          <li>Snare drum</li>
+          <li>Rack tom</li>
+          <li>Floor tom</li>
+          <li>Drum overhead</li>
+          <li>Drum overhead</li>
+          <li>Bass (straight to the PA from the HX Stomp)</li>
+          <li>Guitar cab, mic'd up</li>
+          <li>Vocal mic (George)</li>
+        </ol>
+      </section>
+
+      <section>
+        <h2 class="section-heading">Good to know</h2>
+        <ul class="tech-list">
+          <li>George is the only vocalist. There are no backing vocals.</li>
+          <li>Both guitar setups plug into the same cab.</li>
+        </ul>
+      </section>
+
+      <section class="contact-box">
+        <div class="section-heading">TECHNICAL ENQUIRIES</div>
+        <a href="mailto:pesteuk@gmail.com" class="email-link">pesteuk@gmail.com</a>
+      </section>
+
+    </main>
+
+  </div>
+
+</body>
+</html>

@@ -42,6 +42,7 @@ body {
 }
 
 .container {
+  width: 100%;
   max-width: 800px;
   margin: 0 auto;
   padding: 3rem 1.5rem;
@@ -138,25 +139,6 @@ body {
   filter: grayscale(0%) contrast(1.1);
 }
 
-.question-box {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: rgba(148, 44, 44, 0.05);
-}
-
-.question-mark {
-  font-family: var(--font-heading);
-  font-size: 4rem;
-  color: var(--red-bright);
-  font-weight: 900;
-  opacity: 0.75;
-}
-
-.vacant-card {
-  border: 1px dashed rgba(148, 44, 44, 0.5);
-}
-
 .member-info {
   padding: 0.85rem;
 }
@@ -169,20 +151,12 @@ body {
   line-height: 1.1;
 }
 
-.vacant-title {
-  color: var(--grey-muted);
-}
-
 .member-role {
   font-family: var(--font-punk);
   font-size: 0.85rem;
   letter-spacing: 0.15em;
   color: var(--red-bright);
   margin-top: 0.2rem;
-}
-
-.vacant-role {
-  color: var(--red-bright);
 }
 
 /* Contact Links */
