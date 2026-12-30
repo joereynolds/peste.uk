@@ -54,6 +54,7 @@ body {
 .header {
   border-bottom: 1px solid var(--grey-border);
   padding: 2rem 0;
+  text-align: center;
 }
 
 .brand-title {
@@ -66,12 +67,17 @@ body {
   margin-bottom: 0.5rem;
 }
 
-.brand-subtitle {
-  font-family: var(--font-punk);
-  font-size: 1.1rem;
-  letter-spacing: 0.2em;
-  color: var(--red-bright);
-  text-transform: uppercase;
+.brand-logo {
+  display: block;
+  width: 100%;
+  max-width: 280px;
+  height: auto;
+  margin: 0 auto;
+}
+
+/* Page title under the logo on the press kit and tech spec */
+.brand-logo + .brand-title {
+  margin-top: 2rem;
 }
 
 /* Main Content */
@@ -198,6 +204,27 @@ body {
 
 .social-link:hover {
   color: var(--red-bright);
+}
+
+.heading-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  column-gap: 1.5rem;
+}
+
+.press-kit-link {
+  font-family: var(--font-punk);
+  font-size: 1rem;
+  letter-spacing: 0.1em;
+  color: var(--red-bright);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.press-kit-link:hover {
+  color: #fff;
 }
 
 /* Responsive */
